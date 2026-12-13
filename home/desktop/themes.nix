@@ -18,8 +18,6 @@ in
 
     home.packages = with pkgs; [
       # gtk stuff
-      gtk-engine-murrine
-      gtk_engines
       gsettings-desktop-schemas
       lxappearance
     ];
