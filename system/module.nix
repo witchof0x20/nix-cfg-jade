@@ -103,6 +103,8 @@ in
           trusted-users = pkgs.lib.mkAfter [ "root" "@wheel" ];
           # Enable flakes and commands
           experimental-features = [ "nix-command" "flakes" ];
+          # Colored build/download counts with one line per active build (Lix)
+          log-format = "multiline-with-logs";
           # Auto allocate UIDs
           # auto-allocate-uids = true;
         };
